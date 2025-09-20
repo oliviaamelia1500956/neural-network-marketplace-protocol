@@ -8,6 +8,9 @@ cache_dir = "./.cache"
 [contracts.ai-model-verification-engine]
 path = "contracts/ai-model-verification-engine.clar"
 
+[contracts.collaborative-ai-revenue-distributor]
+path = "contracts/collaborative-ai-revenue-distributor.clar"
+
 [repl.analysis]
 passes = ["check_checker"]
 check_checker = { trusted_sender = false, trusted_caller = false, callee_filter = false }
